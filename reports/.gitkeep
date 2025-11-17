@@ -1,0 +1,2 @@
+# This file ensures the reports directory is tracked by git
+# Report files are ignored by .gitignore but the directory structure is preserved

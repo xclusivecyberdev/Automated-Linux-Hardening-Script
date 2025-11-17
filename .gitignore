@@ -1,0 +1,31 @@
+# Logs
+logs/*.log
+logs/*.json
+
+# Reports
+reports/*.html
+reports/*.json
+reports/*.txt
+reports/*.pdf
+
+# Backups
+*.backup.*
+*.bak
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Editor specific
+.vscode/
+.idea/
+*.sublime-*
+
+# Local configuration overrides
+config/hardening.local.conf
